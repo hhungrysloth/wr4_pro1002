@@ -27,8 +27,8 @@ sqlite3 library.db ".read schema.sql"
 sqlite3 library.db ".read data.sql"
 sqlite3 library.db ".read queries.sql"
 
-This creates `library.db`, loads the sample data, and runs the queries.
+This creates "library.db", loads the sample data, and runs the queries.
 
 ## Reflections
 
-I think I need to have a little academic guiding session, because I'm writing code and I think I'm able to get things to work a lot of the time with searching and troubleshooting, but I don't neccessarily understand why it works hahah. 
+I think I need to have a little academic guiding session before the exam. Because I'm writing code and I think I'm able to get things to work a lot of the time with searching and troubleshooting, but I don't neccessarily understand why it works hahah. And maybe no coder knows how it works but I kinda want to understand why. 
